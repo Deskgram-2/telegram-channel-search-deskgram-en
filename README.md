@@ -1,13 +1,13 @@
-# Telegram Channel and Group Search with Deskgram 2
+﻿# Telegram Channel and Group Search with Deskgram 2
 
 Telegram Channel and Group Search in Deskgram 2 helps you build a source map from keyword clusters instead of doing scattered manual discovery. This module is useful when you need to enter a niche from scratch, find relevant Telegram communities, and prepare the next stage for parsing, invite flows, or manual research.
 
-[Deskgram 2 Hub](https://github.com/Deskgram-2/deskgram-2-telegram-automation-en) · [Website](https://deskgram2.com/) · [Telegram Bot](https://t.me/DG2welcomebot) · [Web Preview](https://deskgram2.com/web-preview)
+[Deskgram 2 Hub](https://github.com/Deskgram-2/deskgram-2-telegram-automation-en) · [Website](https://deskgram2.com/) · [Telegram Bot](https://t.me/DG2welcomebot) · [Web Preview](https://deskgram2.com/web-preview?path=%2Fapp-demo%2F&lang=en)
 ## Interactive Web Preview
 
-[![Interactive Demo](https://img.shields.io/badge/DEMO-Try_in_Browser-brightgreen?style=for-the-badge&logo=google-chrome)](https://deskgram2.com/web-preview?path=%2Fapp-demo%2Ffunctions%2Fsearch_channels_groups)
+[![Interactive Demo](https://img.shields.io/badge/DEMO-Try_in_Browser-brightgreen?style=for-the-badge&logo=google-chrome)](https://deskgram2.com/web-preview?path=%2Fapp-demo%2Ffunctions%2Fsearch_channels_groups&lang=en)
 
-Try the module interface in the browser: [Open web preview](https://deskgram2.com/web-preview?path=%2Fapp-demo%2Ffunctions%2Fsearch_channels_groups)
+Try the module interface in the browser: [Open web preview](https://deskgram2.com/web-preview?path=%2Fapp-demo%2Ffunctions%2Fsearch_channels_groups&lang=en)
 
 
 
@@ -118,3 +118,4 @@ Yes. It is the most natural entry layer when you still need to find the communit
 ### Can the result be reused later?
 
 Yes. This module is designed as a discovery layer that feeds later parsing and growth workflows.
+
