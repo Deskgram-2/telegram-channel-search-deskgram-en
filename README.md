@@ -11,6 +11,10 @@ Try the module interface in the browser: [Open web preview](https://deskgram2.co
 
 
 
+## Screenshots
+
+![Channel and group search interface](assets/screenshots/search-channels-groups__main__en.png)
+
 ## About the module
 
 | Parameter | What is inside |
